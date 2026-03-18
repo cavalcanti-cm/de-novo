@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elas Seguras</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header>
+  <h1>ELAS SEGURAS</h1>
+  <nav>
+    <a href="#" onclick="verificarLogin('pages/vagas.html')">Vagas</a>
+    <a href="#" onclick="verificarLogin('pages/cursos.html')">Cursos</a>
+    <a href="#" onclick="verificarLogin('pages/creches.html')">Creches</a>
+    <a href="#" onclick="verificarLogin('pages/apoio.html')">Rede de Apoio</a>
+    <a href="#" onclick="verificarLogin('pages/delegacias.html')">Delegacias</a>
+    <a href="#" onclick="verificarLogin('pages/educacao-assedio.html')">Educação</a>
+    <a class="login" href="pages/login-usuario.html">Entrar</a>
+    <button onclick="logout()" class="logout">Sair</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Proteção, apoio e oportunidades para mulheres</h2>
+  <p>Denuncie assédio, encontre ajuda e oportunidades de trabalho.</p>
+  <div class="botoes">
+    <button onclick="verificarLogin('pages/denuncia.html')">Fazer denúncia</button>
+    <button class="emergencia" onclick="ligarEmergencia()">🚨 Emergência</button>
+  </div>
+</section>
+
+<section class="sobre">
+  <h2>Como podemos ajudar</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Denúncia segura</h3>
+      <p>Registre casos de assédio de forma anônima e segura.</p>
+    </div>
+    <div class="card">
+      <h3>Rede de apoio</h3>
+      <p>Encontre hospitais, centros psicológicos e apoio social.</p>
+    </div>
+    <div class="card">
+      <h3>Oportunidades</h3>
+      <p>Acesse vagas de emprego e cursos profissionalizantes.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Elas Seguras</p>
+  <a href="pages/privacidade.html">Política de Privacidade</a>
+</footer>
+
+<!-- Google Tradutor -->
+<div id="google_translate_element"></div>
+
+<!-- MENU ACESSIBILIDADE FLUTUANTE -->
+<div class="menu-acessibilidade">
+  <button class="btn-acess" onclick="toggleMenu()">⚙️</button>
+  <div id="painelAcess" class="painel-acess">
+    <button onclick="ouvirPagina()">🔊 Ouvir página</button>
+    <button onclick="alternarContraste()">🎨 Alto contraste</button>
+    <button onclick="aumentarFonte()">🔠 A+</button>
+    <button onclick="diminuirFonte()">🔠 A-</button>
+    <button onclick="toggleMenu()">❌ Fechar</button>
+  </div>
+</div>
+
+<!-- VLibras -->
+<div vw class="enabled">
+  <div vw-access-button></div>
+  <div vw-plugin-wrapper></div>
+</div>
+
+<!-- Scripts JS -->
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script src="js/script.js"></script>
+
+<script>
+  // Inicializa VLibras
+  new window.VLibras.Widget('https://vlibras.gov.br/app');
+
+  // Inicializa Google Tradutor
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({pageLanguage: 'pt'}, 'google_translate_element');
+  }
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Registrar denúncia</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+   <div class="page-content">
+
+<h2>Registrar denúncia</h2>
+
+<form onsubmit="gerarProtocolo(event)">
+
+<label>Tipo de denúncia</label>
+
+<select required>
+
+<option value="">Selecione</option>
+<option>Assédio</option>
+<option>Violência</option>
+<option>Abuso</option>
+
+</select>
+
+<label>Descreva o ocorrido</label>
+
+<textarea placeholder="Descreva o ocorrido" required></textarea>
+
+<button type="submit">Enviar denúncia</button>
+
+</form>
+
+<p id="protocolo"></p>
+
+</div> 
+
+<script src="../js/script.js"></script>
+
+</body>
+
+</html>
